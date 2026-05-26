@@ -26,7 +26,7 @@ jobs:
             -e GITHUB_USER="MdFahadcodes" \
             -v ${{ github.workspace }}:/app \
             vowel-frequency-analyzer:latest
-      
+
       - name: Commit and Push Changes
         run: |
           git config --global user.name "github-actions[bot]"
